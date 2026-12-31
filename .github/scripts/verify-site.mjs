@@ -56,8 +56,13 @@ for (const file of htmlFiles) {
     i++;
     const code = match[1];
     if (!code.trim()) continue;
+    // Structured data (<script type="application/ld+json">) is JSON, not
+    // JavaScript: parse it as JSON, so a broken block still fails loud
+    // instead of being skipped or misread as a JS syntax error.
+    const isJsonLd = /\btype\s*=\s*["']application\/ld\+json["']/i.test(match[0].slice(0, match[0].indexOf('>') + 1));
     try {
-      new Function(code);
+      if (isJsonLd) JSON.parse(code);
+      else new Function(code);
     } catch (e) {
       failures.push(`${relative(ROOT, file)}: inline <script> #${i} — ${e.message}`);
     }

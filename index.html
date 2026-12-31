@@ -6,21 +6,21 @@
 
   <title>Osos Discos — Cameron Kelly & Marshall T · Philadelphia DJs</title>
   <meta name="description" content="Osos Discos — Cameron Kelly & Marshall T. Philadelphia DJ duo and event sound. Book a consult or build your own gear package." />
-  <link rel="canonical" href="https://guthrieent.com/" />
+  <link rel="canonical" href="https://ososdiscos.com/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://guthrieent.com/" />
+  <meta property="og:url" content="https://ososdiscos.com/" />
   <meta property="og:title" content="Osos Discos — Cameron Kelly & Marshall T" />
   <meta property="og:description" content="Philadelphia DJ duo and event sound. Book a consult or build your own gear package." />
-  <meta property="og:image" content="https://guthrieent.com/assets/og-image.jpg" />
+  <meta property="og:image" content="https://ososdiscos.com/assets/og-image.jpg" />
   <meta property="og:image:alt" content="Osos Discos — disco statues bathed in colored light" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Osos Discos — Cameron Kelly & Marshall T" />
   <meta name="twitter:description" content="Philadelphia DJ duo and event sound. Book a consult or build your own gear package." />
-  <meta name="twitter:image" content="https://guthrieent.com/assets/og-image.jpg" />
+  <meta name="twitter:image" content="https://ososdiscos.com/assets/og-image.jpg" />
 
   <link rel="icon" type="image/png" href="assets/logo-osos.png" />
   <link rel="apple-touch-icon" href="assets/logo-osos.png" />
@@ -452,7 +452,58 @@
       .bg-img { animation: none !important; transform: none !important; height: 100%; }
       .src, .social, .tip-jar, .reveal .label { transition: none; }
     }
+
+    /* ── CONTACT LINE ─────────────────────────────────────
+       The one plain-text way to reach us on the home page. Sits below
+       the stage in normal flow so it never moves the composition above. */
+    .contact-foot {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 22px 16px 34px;
+      font-family: 'Jost', 'Futura', 'Century Gothic', system-ui, sans-serif;
+      font-weight: 800;
+      font-style: italic;
+      font-size: 15px;
+      letter-spacing: 0.04em;
+      color: #fff;
+      text-shadow: 0 1px 4px #000;
+    }
+    .contact-foot a { color: #7ff3ff; text-decoration: none; }
+    .contact-foot a:hover, .contact-foot a:focus-visible { text-decoration: underline; }
   </style>
+
+  <!-- Structured data: tells search engines who this is and where, so
+       "Philadelphia house DJ" style searches can surface the site. No
+       phone or street address on purpose: not confirmed for public use. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["MusicGroup", "LocalBusiness"],
+    "name": "Osos Discos",
+    "alternateName": "Osos Discos — Cameron Kelly & Marshall T",
+    "description": "Philadelphia house and disco DJ duo. DJ sets, event sound and gear rental.",
+    "url": "https://ososdiscos.com/",
+    "image": "https://ososdiscos.com/assets/og-image.jpg",
+    "logo": "https://ososdiscos.com/assets/logo-osos.png",
+    "genre": ["House", "Disco"],
+    "email": "cameron@phillydisco.com",
+    "areaServed": "Philadelphia, PA",
+    "address": { "@type": "PostalAddress", "addressLocality": "Philadelphia", "addressRegion": "PA", "addressCountry": "US" },
+    "parentOrganization": { "@type": "Organization", "name": "Guthrie Entertainment LLC" },
+    "member": [
+      { "@type": "Person", "name": "Cameron Kelly" },
+      { "@type": "Person", "name": "Marshall T" }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/ososdiscos",
+      "https://soundcloud.com/kineticnola",
+      "https://ra.co/promoters/191868",
+      "https://www.twitch.tv/chefcamalama",
+      "https://www.facebook.com/DjCameronKelly/"
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -647,6 +698,11 @@
     </a>
 
   </main>
+
+  <footer class="contact-foot scene">
+    Book us: <a href="consult.html">request a consult</a> &nbsp;·&nbsp;
+    <a href="mailto:cameron@phillydisco.com">cameron@phillydisco.com</a>
+  </footer>
 
   <a class="tip-jar scene" href="https://venmo.com/u/Totoro_mg" target="_blank" rel="noopener" aria-label="Tip the sound guy on Venmo">
     <span class="tip-jar-label">Tip the<br />sound guy</span>

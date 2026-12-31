@@ -4,4 +4,4 @@ Disallow: /api/
 Disallow: /thankyou.html
 Disallow: /functions/
 
-Sitemap: https://guthrieent.com/sitemap.xml
+Sitemap: https://ososdiscos.com/sitemap.xml
